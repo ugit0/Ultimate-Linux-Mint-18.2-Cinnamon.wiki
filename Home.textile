@@ -1,9 +1,9 @@
 Welcome to the Ultimate-Mint-18.2-Cinnamon wiki!
 
-This is merely a copy of works of Eric Dubois.
+This is merely a copy of works of Erik Dubois.
 A great tutor to your Linux crave!
 Find him at his page 
 "https://erikdubois.be":https://erikdubois.be
 
 This git clone contains scripts on installing a complete system based off Linux Mint. 
-Files are located "here":https://github.com/ugit0/Ultimate-Mint-18.2-Cinnamon, the original files are located at "Eric's own GitHub":https://github.com/erikdubois/Ultimate-Linux-Mint-18.2-Cinnamon where I copied for easy access
+Files are located "here":https://github.com/ugit0/Ultimate-Mint-18.2-Cinnamon, the original files are located at "Erik's own GitHub":https://github.com/erikdubois/Ultimate-Linux-Mint-18.2-Cinnamon where I copied for easy access
